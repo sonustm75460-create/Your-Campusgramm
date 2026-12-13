@@ -1,0 +1,7 @@
+# Flash>=3.0,<4.0
+# Werkzeug>=3.0
+
+flask
+flask-cors
+werkzeug
+gunicorn

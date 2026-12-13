@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Your Campusgramm</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="toast" class="toast"></div>
+    <section id="auth" class="auth">
+      <div class="hero">
+        <div class="cap">🎓</div>
+        <h1>Your <span>Campusgramm</span></h1>
+        <p>Connect · Share · Grow</p>
+      </div>
+      <form id="authForm" class="authbox">
+        <div class="tabs">
+          <button type="button" id="loginTab" class="selected">Login</button
+          ><button type="button" id="registerTab">Create Account</button>
+        </div>
+        <input id="name" placeholder="Full name" class="hide" /><input
+          id="email"
+          type="email"
+          placeholder="Email address"
+          required
+        /><input
+          id="password"
+          type="password"
+          placeholder="Password (8+ characters)"
+          required
+        /><button class="primary">Continue</button
+        ><small>Keep your password private.</small>
+      </form>
+    </section>
+    <div id="app" class="hide">
+      <aside>
+        <div class="logo">🎓 Your <b>Campusgramm</b></div>
+        <button data-page="home" class="active">⌂ Home</button
+        ><button data-page="messages">✉ Chat</button
+        ><button data-page="notifications">♧ Notifications</button
+        ><button data-page="profile">◉ Profile</button
+        ><button id="logout">↪ Logout</button>
+      </aside>
+      <main>
+        <header>
+          <b class="mobileLogo">🎓 Your Campusgramm</b><span id="hello"></span>
+        </header>
+        <section id="homePage" class="page">
+          <div class="panel">
+            <h3>Campus Stories <small> · disappear after 24 hours</small></h3>
+            <div id="stories" class="stories"></div>
+          </div>
+          <div class="panel composer">
+            <textarea
+              id="caption"
+              placeholder="What's happening on your campus?"
+            ></textarea>
+            <div class="tools">
+              <label
+                >▧ Photo / Video<input
+                  id="media"
+                  type="file"
+                  accept="image/*,video/mp4,video/webm" /></label
+              ><button id="sharePost" class="primary">Share Post</button>
+            </div>
+          </div>
+          <h3>Campus Feed</h3>
+          <div id="feed"></div>
+        </section>
+        <section id="messagesPage" class="page hide">
+          <h2>Messages <small>· auto refresh</small></h2>
+          <div class="chat panel">
+            <div id="people" class="people"></div>
+            <div class="chatright">
+              <b id="chatTitle">Choose a person</b>
+              <div id="chatMessages" class="chatmessages"></div>
+              <form id="sendForm">
+                <input id="message" placeholder="Write a message" /><button
+                  class="primary"
+                >
+                  Send
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
+        <section id="notificationsPage" class="page hide">
+          <h2>Notifications</h2>
+          <div id="notifications" class="panel"></div>
+        </section>
+        <section id="profilePage" class="page hide">
+          <div id="profile" class="panel"></div>
+        </section>
+      </main>
+    </div>
+    <div id="commentsModal" class="modal hide">
+      <div class="modalbox">
+        <button id="closeModal" class="close">×</button>
+        <h2>Comments</h2>
+        <div id="comments"></div>
+        <form id="commentForm">
+          <input id="commentText" placeholder="Write a comment" /><button
+            class="primary"
+          >
+            Send
+          </button>
+        </form>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

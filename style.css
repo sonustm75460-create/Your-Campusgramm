@@ -1,0 +1,409 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f5f3fb;
+  color: #21183a;
+  font-family: Inter, Arial;
+}
+button,
+input,
+textarea {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+  border: 0;
+}
+.hide {
+  display: none !important;
+}
+.primary {
+  background: linear-gradient(110deg, #7028e4, #a02ff0);
+  color: white;
+  border-radius: 12px;
+  padding: 13px 20px;
+  font-weight: 700;
+}
+.auth {
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 20%, #5b20a8, #17102e 65%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 55px;
+  padding: 25px;
+  color: white;
+}
+.hero {
+  text-align: center;
+}
+.cap {
+  font-size: 75px;
+}
+.hero h1 {
+  font-size: 42px;
+}
+.hero h1 span,
+.logo b {
+  color: #bd91ff;
+}
+.hero p {
+  letter-spacing: 2px;
+}
+.authbox {
+  background: white;
+  color: #21183a;
+  border-radius: 22px;
+  padding: 28px;
+  width: min(400px, 95vw);
+  display: grid;
+  gap: 13px;
+}
+.authbox input,
+.chat input,
+.composer textarea,
+#commentText {
+  padding: 15px;
+  border: 1px solid #ddd8ea;
+  border-radius: 12px;
+  outline: none;
+}
+.authbox small {
+  text-align: center;
+  color: #888;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+}
+.tabs button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f0edf7;
+  color: #655d78;
+}
+.tabs .selected {
+  background: #7028e4;
+  color: white;
+}
+aside {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 225px;
+  background: #17112e;
+  color: white;
+  padding: 22px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.logo {
+  font-weight: 800;
+  padding: 8px 5px 25px;
+}
+aside button {
+  background: none;
+  color: #d8d0e9;
+  text-align: left;
+  padding: 14px;
+  border-radius: 11px;
+}
+aside button.active,
+aside button:hover {
+  background: #7028e4;
+  color: white;
+}
+#logout {
+  margin-top: auto;
+}
+main {
+  margin-left: 225px;
+  padding: 0 35px 50px;
+  max-width: 1050px;
+}
+header {
+  height: 70px;
+  border-bottom: 1px solid #e8e4f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+.mobileLogo {
+  display: none;
+}
+.page {
+  max-width: 760px;
+  margin: auto;
+}
+.panel {
+  background: white;
+  border: 1px solid #ece8f3;
+  border-radius: 17px;
+  padding: 19px;
+  margin-bottom: 18px;
+  box-shadow: 0 5px 20px #21113c08;
+}
+h2,
+h3 {
+  margin-top: 10px;
+}
+small {
+  color: #888;
+  font-weight: 400;
+}
+.stories {
+  display: flex;
+  gap: 15px;
+  overflow: auto;
+}
+.story {
+  min-width: 65px;
+  text-align: center;
+  font-size: 12px;
+  cursor: pointer;
+}
+.ring {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(130deg, #ffb12e, #e52c9a, #7028e4);
+  padding: 3px;
+  margin: auto auto 5px;
+}
+.ring img,
+.ring span {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 2px solid white;
+  background: #eee;
+  object-fit: cover;
+  display: grid;
+  place-items: center;
+}
+.composer textarea {
+  width: 100%;
+  min-height: 65px;
+  resize: vertical;
+  border: 0;
+}
+.tools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #eee;
+  padding-top: 12px;
+}
+.tools label {
+  color: #7028e4;
+  font-weight: 700;
+  cursor: pointer;
+}
+.tools input {
+  display: none;
+}
+.post {
+  padding: 0;
+  overflow: hidden;
+}
+.posthead {
+  padding: 15px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.avatar {
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #eadfff;
+  color: #7028e4;
+  font-weight: 800;
+}
+.postmedia {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  background: #eee;
+}
+.caption {
+  padding: 12px 16px;
+}
+.actions {
+  padding: 12px 16px;
+  border-top: 1px solid #eee;
+  display: flex;
+  gap: 20px;
+}
+.actions button {
+  background: none;
+  color: #5d566d;
+}
+.actions .liked {
+  color: #e52c76;
+}
+.chat {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  min-height: 520px;
+  padding: 0;
+  overflow: hidden;
+}
+.people {
+  border-right: 1px solid #eee;
+  padding: 12px;
+}
+.person {
+  padding: 13px 5px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+.chatright {
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  min-width: 0;
+}
+.chatmessages {
+  flex: 1;
+  max-height: 400px;
+  overflow: auto;
+  padding: 12px;
+}
+.bubble {
+  background: #f0edf7;
+  border-radius: 14px;
+  padding: 10px 13px;
+  margin: 8px 0;
+  width: fit-content;
+  max-width: 80%;
+  font-size: 14px;
+}
+.mine {
+  background: #7028e4;
+  color: white;
+  margin-left: auto;
+}
+#sendForm,
+#commentForm {
+  display: flex;
+  gap: 8px;
+  padding-top: 10px;
+}
+#sendForm input,
+#commentForm input {
+  flex: 1;
+  min-width: 0;
+}
+.notice {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+.profile {
+  text-align: center;
+  padding: 30px;
+}
+.modal {
+  position: fixed;
+  inset: 0;
+  background: #100923bb;
+  display: grid;
+  place-items: center;
+  padding: 15px;
+}
+.modalbox {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  width: min(500px, 100%);
+  max-height: 85vh;
+  overflow: auto;
+  position: relative;
+}
+.close {
+  float: right;
+  font-size: 23px;
+  background: #eee;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+}
+.toast {
+  position: fixed;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #21183a;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 12px;
+  z-index: 10;
+  opacity: 0;
+  pointer-events: none;
+}
+.toast.show {
+  opacity: 1;
+}
+@media (max-width: 700px) {
+  .auth {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .hero h1 {
+    font-size: 30px;
+  }
+  .cap {
+    font-size: 48px;
+  }
+  aside {
+    inset: auto 0 0;
+    width: 100%;
+    height: 62px;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 5px;
+    z-index: 5;
+  }
+  aside .logo,
+  aside button#logout {
+    display: none;
+  }
+  aside button {
+    padding: 10px;
+    font-size: 12px;
+  }
+  main {
+    margin: 0;
+    padding: 0 12px 80px;
+  }
+  header {
+    height: 58px;
+  }
+  .mobileLogo {
+    display: block;
+    font-size: 13px;
+  }
+  .chat {
+    grid-template-columns: 105px 1fr;
+  }
+  .people {
+    font-size: 12px;
+    padding: 6px;
+  }
+  .chatright {
+    padding: 8px;
+  }
+  .chatmessages {
+    padding: 5px;
+  }
+  .panel {
+    padding: 13px;
+  }
+}
